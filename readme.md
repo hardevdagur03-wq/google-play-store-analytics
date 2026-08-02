@@ -378,9 +378,9 @@ This project demonstrates how data analytics can help organizations:
 
 ### 📬 Connect with Me
 
-- GitHub: *Add your GitHub Profile*
-- LinkedIn: *Add your LinkedIn Profile*
-- Email: *Add your Professional Email*
+- GitHub: *https://github.com/hardevdagur03-wq/*
+- LinkedIn: *https://www.linkedin.com/in/hardev-dagur-924760394/*
+- Email: *hardevdagur03@gmail.com*
 
 ---
 
